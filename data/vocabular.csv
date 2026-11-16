@@ -1,0 +1,106 @@
+camp,cod,eticheta,descriere
+categorie,investigatie,Investigație,Publicații dedicate anchetelor și investigațiilor jurnalistice
+categorie,local,Local,"Publicații locale sau regionale, cu anchete și reportaje"
+categorie,tematic,Tematic,"Publicații dedicate unui singur domeniu (culte, politică, mediu etc.)"
+categorie,generalist,Generalist,"Publicații de știri generale, cu componentă de investigație"
+categorie,opinie,Opinie și analiză,"Platforme de comentariu, analiză și editoriale"
+categorie,fact-checking,Verificare și dezinformare,"Verificarea faptelor, monitorizarea dezinformării"
+categorie,cultural,Cultural,Publicații culturale independente
+tip,investigatie,Investigație,
+tip,reportaj,Reportaj,
+tip,video,Video,
+tip,podcast,Podcast,
+tip,dezinformare,Dezinformare,
+tip,politic,Politică,
+tip,justitie,Justiție,
+tip,crima-organizata,Crimă organizată,
+tip,culte,Culte,
+tip,mediu,Mediu,
+tip,economie,Economie,
+tip,administratie-locala,Administrație locală,
+tip,explicativ,Explicativ,"Jurnalism explicativ, context"
+tip,satira,Satiră,
+format,site,Site,
+format,newsletter,Newsletter,
+format,podcast,Podcast,
+format,video,Video,"Canal video (YouTube, TV)"
+format,social,Rețele sociale,Publicație prezentă doar pe rețele sociale
+acoperire,national,Național,
+acoperire,regional,Regional,
+acoperire,local,Local,
+limba,ro,Română,
+limba,hu,Maghiară,
+limba,en,Engleză,
+stare,arhivat,Arhivat,Nu mai publică; arhiva este online
+stare,offline,Offline,Site-ul nu mai răspunde
+stare,ascuns,Ascuns,"Rămâne în date, nu apare pe site"
+clasificare_stare,propus,Propus,Așteaptă decizia editorului
+clasificare_stare,acceptat,Acceptat,Apare pe site
+retea,facebook,Facebook,
+retea,instagram,Instagram,
+retea,youtube,YouTube,
+retea,x,X,
+retea,tiktok,TikTok,
+retea,linkedin,LinkedIn,
+retea,bluesky,Bluesky,
+retea,threads,Threads,
+retea,mastodon,Mastodon,
+retea,telegram,Telegram,
+retea,substack,Substack,
+retea,patreon,Patreon,
+retea,newsletter,Newsletter,
+metoda_donatie,paypal,PayPal,
+metoda_donatie,patreon,Patreon,
+metoda_donatie,presspay,PressPay,
+metoda_donatie,stripe,Stripe / card,
+metoda_donatie,braintree,Braintree / card,
+metoda_donatie,revolut,Revolut,
+metoda_donatie,euplatesc,euplatesc.ro,
+metoda_donatie,bancar,Transfer bancar,
+metoda_donatie,sms,SMS,
+metoda_donatie,formular,Formular pe site,
+metoda_donatie,buymeacoffee,Buy Me a Coffee,
+metoda_donatie,substack,Abonament Substack,
+metoda_donatie,3-5-procente,"3,5% din impozit",
+judet,AB,Alba,Sursa: core-assets/data/geo/judete.csv
+judet,AR,Arad,Sursa: core-assets/data/geo/judete.csv
+judet,AG,Argeș,Sursa: core-assets/data/geo/judete.csv
+judet,BC,Bacău,Sursa: core-assets/data/geo/judete.csv
+judet,BH,Bihor,Sursa: core-assets/data/geo/judete.csv
+judet,BN,Bistrița-Năsăud,Sursa: core-assets/data/geo/judete.csv
+judet,BT,Botoșani,Sursa: core-assets/data/geo/judete.csv
+judet,BR,Brăila,Sursa: core-assets/data/geo/judete.csv
+judet,BV,Brașov,Sursa: core-assets/data/geo/judete.csv
+judet,B,București,Sursa: core-assets/data/geo/judete.csv
+judet,BZ,Buzău,Sursa: core-assets/data/geo/judete.csv
+judet,CL,Călărași,Sursa: core-assets/data/geo/judete.csv
+judet,CS,Caraș-Severin,Sursa: core-assets/data/geo/judete.csv
+judet,CJ,Cluj,Sursa: core-assets/data/geo/judete.csv
+judet,CT,Constanța,Sursa: core-assets/data/geo/judete.csv
+judet,CV,Covasna,Sursa: core-assets/data/geo/judete.csv
+judet,DB,Dâmbovița,Sursa: core-assets/data/geo/judete.csv
+judet,DJ,Dolj,Sursa: core-assets/data/geo/judete.csv
+judet,GL,Galați,Sursa: core-assets/data/geo/judete.csv
+judet,GR,Giurgiu,Sursa: core-assets/data/geo/judete.csv
+judet,GJ,Gorj,Sursa: core-assets/data/geo/judete.csv
+judet,HR,Harghita,Sursa: core-assets/data/geo/judete.csv
+judet,HD,Hunedoara,Sursa: core-assets/data/geo/judete.csv
+judet,IL,Ialomița,Sursa: core-assets/data/geo/judete.csv
+judet,IS,Iași,Sursa: core-assets/data/geo/judete.csv
+judet,IF,Ilfov,Sursa: core-assets/data/geo/judete.csv
+judet,MM,Maramureș,Sursa: core-assets/data/geo/judete.csv
+judet,MH,Mehedinți,Sursa: core-assets/data/geo/judete.csv
+judet,MS,Mureș,Sursa: core-assets/data/geo/judete.csv
+judet,NT,Neamț,Sursa: core-assets/data/geo/judete.csv
+judet,OT,Olt,Sursa: core-assets/data/geo/judete.csv
+judet,PH,Prahova,Sursa: core-assets/data/geo/judete.csv
+judet,SJ,Sălaj,Sursa: core-assets/data/geo/judete.csv
+judet,SM,Satu Mare,Sursa: core-assets/data/geo/judete.csv
+judet,SB,Sibiu,Sursa: core-assets/data/geo/judete.csv
+judet,SV,Suceava,Sursa: core-assets/data/geo/judete.csv
+judet,TR,Teleorman,Sursa: core-assets/data/geo/judete.csv
+judet,TM,Timiș,Sursa: core-assets/data/geo/judete.csv
+judet,TL,Tulcea,Sursa: core-assets/data/geo/judete.csv
+judet,VL,Vâlcea,Sursa: core-assets/data/geo/judete.csv
+judet,VS,Vaslui,Sursa: core-assets/data/geo/judete.csv
+judet,VN,Vrancea,Sursa: core-assets/data/geo/judete.csv

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jurnalism independent din România · gov2.ro</title>
+  <meta name="description" content="Listă curatoriată a publicațiilor independente din România, cu accent pe jurnalismul de investigație.">
+  <link rel="canonical" href="https://gov2.ro/liste/jurnalism/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:site_name" content="gov2.ro">
+  <meta property="og:title" content="Jurnalism independent din România">
+  <meta property="og:description" content="Listă curatoriată a publicațiilor independente din România, cu accent pe jurnalismul de investigație.">
+  <meta property="og:url" content="https://gov2.ro/liste/jurnalism/">
+  <meta property="og:image" content="https://gov2.ro/liste/jurnalism/img/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jurnalism independent din România: listă de publicații independente, de la gov2.ro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jurnalism independent din România">
+  <meta name="twitter:description" content="Listă curatoriată a publicațiilor independente din România, cu accent pe jurnalismul de investigație.">
+  <meta name="twitter:image" content="https://gov2.ro/liste/jurnalism/img/share.png">
+  <meta name="theme-color" content="#0b0c0c">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" title="llms.txt" href="llms.txt">
+  <link rel="stylesheet" href="vendor/gov2-ds/gov2.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="jl-skip" href="#continut">Sari la conținut</a>
+  <header class="g2-header">
+    <span class="g2-ro-corner" aria-hidden="true"></span>
+    <div class="g2-header-in g2-container">
+      <a class="g2-wordmark" href="./">gov2.ro<em>/jurnalism</em></a>
+      <nav class="g2-nav" aria-label="Principal">
+        <a href="./" aria-current="page">Lista</a>
+        <a href="#despre">Despre listă</a>
+        <a href="https://github.com/gov2-ro/awesome-jurnalism-investigatie/issues/new">Propune o publicație</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="g2-container jl-main" id="continut">
+    <div class="jl-titlebar">
+      <h1 class="g2-heading-page jl-h1">Jurnalism independent din România</h1>
+      <p class="jl-intro">Publicații independente, cu accent pe investigație · <a href="https://github.com/gov2-ro/awesome-jurnalism-investigatie#ce-intră-în-listă">criterii</a> · <a href="https://github.com/gov2-ro/awesome-jurnalism-investigatie/issues/new">propune o publicație</a></p>
+    </div>
+
+    <form class="jl-toolbar" role="search" id="search-form">
+      <div class="jl-searchbox">
+        <label class="jl-sr" for="q">Caută după nume, descriere, editor sau notă</label>
+        <input class="g2-input" id="q" name="q" type="search" autocomplete="off" placeholder="Caută publicații…   ( / )">
+      </div>
+      <div class="jl-seg" role="group" aria-label="Mod de afișare">
+        <button type="button" data-view="compact" aria-pressed="true">Compact</button>
+        <button type="button" data-view="lista" aria-pressed="false">Listă</button>
+        <button type="button" data-view="grila" aria-pressed="false">Grilă</button>
+      </div>
+      <label class="jl-sortbox">Sortare
+        <select class="jl-select" id="sort" name="sort">
+          <option value="nume">Nume</option>
+          <option value="activitate">Ultima publicare</option>
+          <option value="urmaritori">Urmăritori</option>
+          <option value="din">Vechime</option>
+        </select>
+      </label>
+      <button type="button" class="jl-toggle" id="side-toggle" aria-pressed="false" title="Mută filtrele în bara laterală">Bară laterală</button>
+    </form>
+
+    <div class="jl-body-wrap" id="body-wrap">
+      <aside class="jl-side" id="side" aria-label="Filtre" hidden></aside>
+      <div class="jl-content">
+        <div class="jl-filterrow" id="filters" role="group" aria-label="Filtre"></div>
+        <div class="jl-listhead">
+          <p class="jl-count" id="status" role="status" aria-live="polite"></p>
+          <nav class="jl-toc" id="toc" aria-label="Secțiuni"></nav>
+          <a href="./" class="jl-reset" data-reset hidden>Șterge filtrele</a>
+        </div>
+        <noscript><div class="g2-inset"><p>Lista are nevoie de JavaScript. Datele sunt și în <a href="data.json">data.json</a>.</p></div></noscript>
+        <div id="results"></div>
+        <div class="g2-inset" id="empty" hidden>
+          <p>Nicio publicație nu se potrivește cu această căutare.</p>
+          <p><a href="./" data-reset>Șterge toate filtrele</a></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="jl-about" id="despre" aria-labelledby="despre-t">
+      <h2 class="g2-heading-section" id="despre-t">Despre listă</h2>
+      <p>O listă curatoriată a publicațiilor independente din România, cu accent pe investigație. O publicație intră în listă când este independentă (spune deschis cine o publică și din ce bani), produce conținut propriu și este activă. Citește <a href="https://github.com/gov2-ro/awesome-jurnalism-investigatie#ce-intră-în-listă">criteriile complete</a> sau <a href="https://github.com/gov2-ro/awesome-jurnalism-investigatie/issues/new">propune o publicație</a>.</p>
+    </section>
+  </main>
+
+  <dialog class="jl-dialog" id="panel" aria-labelledby="panel-title">
+    <div class="jl-dialog-in" id="panel-body"></div>
+  </dialog>
+
+  <footer class="g2-footer">
+    <div class="g2-footer-in g2-container">
+      <div class="jl-stack jl-tight">
+        <p><strong>gov2.ro / jurnalism</strong></p>
+        <p class="g2-text-meta" id="generated" hidden>Date: foaia inițială, completate de editori.</p>
+      </div>
+      <nav aria-label="Subsol">
+        <ul class="jl-links">
+          <li><a class="jl-gh" href="https://github.com/gov2-ro/awesome-jurnalism-investigatie" target="_blank" rel="noopener" title="Cod și date pe GitHub" aria-label="Cod și date pe GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></li>
+          <li><a href="data.json">data.json</a></li>
+          <li><a href="https://civtech.gov2.ro/">civtech.gov2.ro</a></li>
+          <li><a href="https://presspay.ro/">PressPay</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

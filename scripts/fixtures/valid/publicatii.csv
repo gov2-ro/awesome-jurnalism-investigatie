@@ -1,0 +1,5 @@
+slug,nume,url,categorie,tip,format,acoperire,judete,limba,descriere_scurta,descriere,editor,an_infiintare,pagina_despre,pagina_echipa,pagina_donatii,metode_donatii,linkuri,stare,clasificare_stare,nota,data_adaugarii
+alfa,Alfa,https://alfa.example/,investigatie,"investigatie,video",site,national,,ro,Anchete despre achiziții publice,,Asociația Alfa,2015,https://alfa.example/despre,,,paypal,https://www.facebook.com/alfa https://substack.com/@alfa,,acceptat,,2026-11-16
+beta,Beta,https://beta.example/,local,,site,local,CJ,ro,,,,,,,,,,,acceptat,,2026-11-10
+gama,Gama,https://www.facebook.com/gama,investigatie,,site,national,,ro,,,,,,,,,,,propus,Din foaia inițială,2026-11-16
+delta,Delta,https://delta.example/,investigatie,,site,national,,ro,Text ascuns,,,,,,,,,ascuns,acceptat,,2026-11-01

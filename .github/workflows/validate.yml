@@ -1,0 +1,28 @@
+name: validate
+
+# Checks every change to the data, the scripts, the site and the workflows.
+on:
+  pull_request:
+    paths: ["data/**", "scripts/**", "site/**", ".github/**"]
+  push:
+    paths: ["data/**", "scripts/**", "site/**", ".github/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate the data
+        run: python3 scripts/validate.py
+      - name: Build the site data
+        run: python3 scripts/build.py --site-dir "$RUNNER_TEMP/site"
+      - name: Unit tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+      - name: JavaScript syntax
+        run: node --check site/app.js

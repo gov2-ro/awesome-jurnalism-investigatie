@@ -1,0 +1,1961 @@
+{
+ "generated": "2026-11-16",
+ "items": [
+  {
+   "about_url": "https://atlatszo.ro/ro/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "https://atlatszo.ro/ro/donate",
+   "editor": "",
+   "first_capture": "2019-11-21",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/atlatszo-erdely.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "hu",
+    "ro"
+   ],
+   "metode_donatii": [
+    "paypal",
+    "euplatesc",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "Linkul de donații din foaia inițială duce la un host de test (dev2.atlatszo.exot.hu): lăsat gol. Acoperirea este în fapt regională (Transilvania); județele așteaptă decizia editorului.",
+   "nume": "Átlátszó Erdély",
+   "og_image": "img/og/atlatszo-erdely.webp",
+   "rss_url": "https://atlatszo.ro/ro/feed/",
+   "screenshot": true,
+   "slug": "atlatszo-erdely",
+   "social": {
+    "facebook": "https://www.facebook.com/atlatszoerdely",
+    "instagram": "https://www.instagram.com/atlatszo_erdely/",
+    "x": "https://twitter.com/erdely_atlatszo",
+    "youtube": "https://www.youtube.com/channel/UC6lunfqCrLA0aDAjt1--TKg"
+   },
+   "status": "online",
+   "team_url": "https://atlatszo.ro/ro/redactia/",
+   "tip": [],
+   "url": "https://atlatszo.ro/ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.ebihoreanul.ro/contact",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Știri din Oradea și județul Bihor - eBihoreanul.ro",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2009-12-31",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/bihoreanul.png",
+   "judete": [
+    "BH"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Bihoreanul",
+   "og_image": "",
+   "rss_url": "https://www.ebihoreanul.ro/rss/",
+   "screenshot": false,
+   "slug": "bihoreanul",
+   "social": {
+    "facebook": "https://www.facebook.com/bihoreanul",
+    "x": "https://twitter.com/Bihoreanul",
+    "youtube": "https://www.youtube.com/channel/UCIsIe-K02BDmTYy2WggD3Qg/"
+   },
+   "status": "online",
+   "team_url": "https://www.ebihoreanul.ro/redactia",
+   "tip": [],
+   "url": "https://www.ebihoreanul.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.biziday.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2010-01-21",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/biziday.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Biziday",
+   "og_image": "img/og/biziday.webp",
+   "rss_url": "https://www.biziday.ro/feed/",
+   "screenshot": true,
+   "slug": "biziday",
+   "social": {
+    "facebook": "https://www.facebook.com/BizidayApp/"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://biziday.ro",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://buletin.de/bucuresti/category/primarie/",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://buletin.de/bucuresti/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Știri și investigații esențiale din capitală",
+   "donate_url": "https://www.patreon.com/BuletinDeBucuresti",
+   "editor": "",
+   "first_capture": "2019-07-30",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/buletin-de-bucuresti.png",
+   "judete": [
+    "B"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Buletin de București",
+   "og_image": "img/og/buletin-de-bucuresti.webp",
+   "rss_url": "https://buletin.de/bucuresti/feed/",
+   "screenshot": false,
+   "slug": "buletin-de-bucuresti",
+   "social": {
+    "facebook": "https://www.facebook.com/buletin.de.buc/",
+    "instagram": "https://www.instagram.com/buletinde.bucuresti/"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://buletin.de/bucuresti/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://captura.ro/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://captura.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "Investigații jurnalistice în sinteză. Explică circumstanțe, unghiuri de abordare și tehnici de documentare.",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2020-09-29",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/captura.png",
+   "judete": [],
+   "latest_post": "2026-11-03",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Captura",
+   "og_image": "img/og/captura.webp",
+   "rss_url": "https://captura.ro/feed/",
+   "screenshot": true,
+   "slug": "captura",
+   "social": {
+    "facebook": "https://www.facebook.com/captura.ro",
+    "instagram": "https://instagram.com/captura.ro",
+    "telegram": "https://t.me/captura_ro",
+    "tiktok": "https://www.tiktok.com/@captura.ro",
+    "x": "https://twitter.com/captura_ro/",
+    "youtube": "https://www.youtube.com/@captura.ro_watchdog"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://captura.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 8300
+    }
+   },
+   "urmaritori_total": 8300
+  },
+  {
+   "about_url": "https://context.ro/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "investigații jurnalistice - crima organizată și fraudele de orice natură",
+   "donate_url": "https://context.ro/sustine/",
+   "editor": "",
+   "first_capture": "2001-05-04",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/context.png",
+   "judete": [],
+   "latest_post": "2026-11-13",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "stripe",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Context",
+   "og_image": "img/og/context.webp",
+   "rss_url": "https://context.ro/feed/",
+   "screenshot": true,
+   "slug": "context",
+   "social": {
+    "facebook": "https://www.facebook.com/Contextro-106795405388798",
+    "instagram": "https://www.instagram.com/context_ro/",
+    "x": "https://twitter.com/Context_ro",
+    "youtube": "https://www.youtube.com/channel/UCflfOMRPLMNs2H4tqCzGlfA"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://context.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://debraila.ro/cockies/",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://debraila.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2016-03-04",
+   "format": [
+    "site"
+   ],
+   "icon": "",
+   "judete": [
+    "BR"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "De Brăila",
+   "og_image": "img/og/de-braila.webp",
+   "rss_url": "https://debraila.ro/feed/",
+   "screenshot": true,
+   "slug": "de-braila",
+   "social": {
+    "facebook": "https://www.facebook.com/debraila",
+    "instagram": "https://www.instagram.com/stiri_debraila/",
+    "tiktok": "https://www.tiktok.com/@debraila.ro"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://debraila.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://beta.dela0.ro/acasa/dela0-cine-suntem/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Mergem întotdeauna la locul faptelor și încercăm să înțelegem resorturile lor.",
+   "donate_url": "https://safielumina.ro/cum-functioneaza/",
+   "editor": "",
+   "first_capture": "2011-10-28",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/dela0.png",
+   "judete": [],
+   "latest_post": "2026-06-10",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "Linkul de donații duce la safielumina.ro (Să Fie Lumină).",
+   "nume": "DELA0",
+   "og_image": "img/og/dela0.webp",
+   "rss_url": "https://beta.dela0.ro/feed/",
+   "screenshot": false,
+   "slug": "dela0",
+   "social": {
+    "facebook": "https://www.facebook.com/Dela0.ro/",
+    "instagram": "https://www.instagram.com/dela0_docs/",
+    "x": "https://twitter.com/rodela0",
+    "youtube": "https://www.youtube.com/dela0"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://dela0.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "Despre drepturile noastre și strâmbele lor, facem fact-checking, documentăm ura (Luiza Vasiliu și Victor Ilie)",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2025-01-14",
+   "format": [
+    "newsletter"
+   ],
+   "icon": "img/icon/drepturisistrambe.png",
+   "judete": [],
+   "latest_post": "",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "Va deveni CtrlF.media (după descrierea newsletterului).",
+   "nume": "Drepturi și strâmbe",
+   "og_image": "img/og/drepturisistrambe.webp",
+   "rss_url": "",
+   "screenshot": false,
+   "slug": "drepturisistrambe",
+   "social": {},
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://substack.com/@drepturisistrambe",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://corporate.dw.com/en/about-dw/s-30688",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://corporate.dw.com/en/contact/s-30606",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Analize și comentarii pe temele care marchează opinia publică românească",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2021-11-15",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/dw-romania.png",
+   "judete": [],
+   "latest_post": "",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "DW România",
+   "og_image": "img/og/dw-romania.webp",
+   "rss_url": "",
+   "screenshot": true,
+   "slug": "dw-romania",
+   "social": {
+    "facebook": "https://facebook.com/dw.romana",
+    "tiktok": "https://tiktok.com/@dw_romana"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://www.dw.com/ro/rom%C3%A2nia/s-10582",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://romania.rferl.org/despre-noi-europa-libera",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2019-02-11",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/europa-libera.png",
+   "judete": [],
+   "latest_post": "2026-11-03",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Europa Liberă România",
+   "og_image": "img/og/europa-libera.webp",
+   "rss_url": "https://romania.rferl.org/api/",
+   "screenshot": false,
+   "slug": "europa-libera",
+   "social": {
+    "facebook": "https://www.facebook.com/europalibera.romania",
+    "instagram": "https://www.instagram.com/europalibera.romania/",
+    "x": "https://twitter.com/EuropaLiberaRo",
+    "youtube": "https://www.youtube.com/channel/UCOk4Hl2jxsTJ4AoyV2zukoQ"
+   },
+   "status": "redirect",
+   "team_url": "https://romania.rferl.org/echipa",
+   "tip": [],
+   "url": "https://romania.europalibera.org/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "O platformă dedicată jurnalismului explicativ, creată pentru a aduce claritate într-o lume inundată de informații trunchiate, false sau complicate. (Marco Badea)",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2024-11-22",
+   "format": [
+    "newsletter"
+   ],
+   "icon": "img/icon/explicativ.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Explicativ",
+   "og_image": "img/og/explicativ.webp",
+   "rss_url": "https://www.explicativ.com/feed",
+   "screenshot": false,
+   "slug": "explicativ",
+   "social": {
+    "facebook": "https://www.facebook.com/explicativcom/",
+    "instagram": "https://www.instagram.com/explicativ_com/",
+    "substack": "https://substack.com/tos",
+    "youtube": "https://www.youtube.com/@ExplicativRomania"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://www.explicativ.com/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 2100
+    }
+   },
+   "urmaritori_total": 2100
+  },
+  {
+   "about_url": "https://www.factual.ro/despre",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "tematic",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.factual.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "Verificăm cât de adevărate sunt declarațiile politicienilor și postările virale de pe rețelele sociale",
+   "descriere_scurta": "",
+   "donate_url": "https://www.patreon.com/factualRo",
+   "editor": "",
+   "first_capture": "2013-11-30",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/factual.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Factual",
+   "og_image": "img/og/factual.webp",
+   "rss_url": "https://www.factual.ro/feed/",
+   "screenshot": true,
+   "slug": "factual",
+   "social": {
+    "facebook": "https://www.facebook.com/factual.ro/",
+    "instagram": "https://www.instagram.com/factual.ro/",
+    "patreon": "https://www.patreon.com/checkout/factualRo",
+    "x": "https://twitter.com/Factual_RO"
+   },
+   "status": "online",
+   "team_url": "https://www.factual.ro/echipa",
+   "tip": [
+    "politic"
+   ],
+   "url": "https://www.factual.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.g4media.ro/about",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.g4media.ro/contact",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "https://www.g4media.ro/doneaza",
+   "editor": "",
+   "first_capture": "2018-01-20",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/g4media.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "paypal",
+    "bancar"
+   ],
+   "newsletter_url": "",
+   "nota": "preluat de Titluri Quality / Radu Budeanu (august 2025)",
+   "nume": "G4Media",
+   "og_image": "img/og/g4media.webp",
+   "rss_url": "https://www.g4media.ro/feed",
+   "screenshot": false,
+   "slug": "g4media",
+   "social": {
+    "facebook": "https://www.facebook.com/g4media.ro",
+    "instagram": "https://www.instagram.com/g4media.ro",
+    "linkedin": "https://ro.linkedin.com/company/g4media-ro",
+    "tiktok": "https://www.tiktok.com/@g4media.ro",
+    "x": "https://x.com/G4Media_ro",
+    "youtube": "https://www.youtube.com/@g4media479"
+   },
+   "status": "online",
+   "team_url": "https://www.g4media.ro/author/redactia",
+   "tip": [],
+   "url": "https://www.g4media.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://hotnews.ro/despre-hotnews?active-tab=despre-noi",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://hotnews.ro/despre-hotnews?active-tab=zyx-publishing-group",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2005-04-18",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/hotnews.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "https://hotnews.ro/newsletter",
+   "nota": "",
+   "nume": "HotNews",
+   "og_image": "img/og/hotnews.webp",
+   "rss_url": "https://hotnews.ro/feed",
+   "screenshot": false,
+   "slug": "hotnews",
+   "social": {
+    "facebook": "https://www.facebook.com/www.hotnews.ro/",
+    "instagram": "https://www.instagram.com/hotnews.ro/",
+    "youtube": "https://www.youtube.com/user/hotnewsromania"
+   },
+   "status": "online",
+   "team_url": "https://hotnews.ro/despre-hotnews?active-tab=despre-noi",
+   "tip": [],
+   "url": "https://www.hotnews.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.info-sud-est.ro/cine-suntem/",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.info-sud-est.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Ziar de informare în județele Constanța și Tulcea",
+   "donate_url": "https://www.info-sud-est.ro/doneaza/",
+   "editor": "",
+   "first_capture": "2012-09-20",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/info-sud-est.png",
+   "judete": [
+    "CT",
+    "TL"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Info Sud-Est",
+   "og_image": "img/og/info-sud-est.webp",
+   "rss_url": "https://www.info-sud-est.ro/feed/",
+   "screenshot": true,
+   "slug": "info-sud-est",
+   "social": {
+    "facebook": "https://www.facebook.com/infosudest/",
+    "instagram": "https://www.instagram.com/infosudest/",
+    "youtube": "https://www.youtube.com/@infosudest"
+   },
+   "status": "online",
+   "team_url": "https://www.info-sud-est.ro/author/redactia-info-sud-est/",
+   "tip": [],
+   "url": "https://www.info-sud-est.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.investigatiimedia.ro/despre-noi",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.investigatiimedia.ro/contactati-ne",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "Centrul de Investigatii Media a aparut din nevoia de informatii reale, verificate si relevante, care sa contrasteze cu marea de fapt divers in care se zbate neputincioasa media romaneasca",
+   "descriere_scurta": "",
+   "donate_url": "https://www.investigatiimedia.ro/donatii",
+   "editor": "",
+   "first_capture": "2012-12-02",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/investigatiimedia.png",
+   "judete": [],
+   "latest_post": "",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular",
+    "paypal",
+    "bancar"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Centrul de Investigații Media",
+   "og_image": "img/og/investigatiimedia.webp",
+   "rss_url": "https://www.investigatiimedia.ro/?format=feed&type=rss",
+   "screenshot": true,
+   "slug": "investigatiimedia",
+   "social": {
+    "facebook": "https://www.facebook.com/investigatiimedia.ro",
+    "x": "https://x.com/Investigatii_Ro"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://www.investigatiimedia.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://investigatoria.ro/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://investigatoria.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "investigație, reportaje și știri cu acoperire națională – \"jurnalism constructiv\"",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2020-11-24",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/investigatoria.png",
+   "judete": [],
+   "latest_post": "2026-11-14",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Investigatoria",
+   "og_image": "img/og/investigatoria.webp",
+   "rss_url": "https://investigatoria.ro/feed/",
+   "screenshot": true,
+   "slug": "investigatoria",
+   "social": {
+    "facebook": "https://www.facebook.com/investigatoria",
+    "instagram": "https://www.instagram.com/investigatoriapress/"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://investigatoria.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://iscoada.com/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://iscoada.com/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "https://iscoada.com/doneaza/",
+   "editor": "",
+   "first_capture": "2020-07-24",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/iscoada.png",
+   "judete": [],
+   "latest_post": "2026-11-09",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "bancar",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Iscoada",
+   "og_image": "img/og/iscoada.webp",
+   "rss_url": "https://iscoada.com/feed/",
+   "screenshot": false,
+   "slug": "iscoada",
+   "social": {
+    "facebook": "https://www.facebook.com/platforma.iscoada",
+    "instagram": "https://www.instagram.com/platforma.iscoada/",
+    "linkedin": "https://www.linkedin.com/company/iscoada/",
+    "tiktok": "https://www.tiktok.com/@iscoada"
+   },
+   "status": "online",
+   "team_url": "https://iscoada.com/despre-noi/echipa/",
+   "tip": [],
+   "url": "https://iscoada.com/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "opinie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Doi jurnaliști. O săptămână de întâmplări. Un ceas pentru a le descifra.",
+   "donate_url": "https://www.patreon.com/judecatadeacum",
+   "editor": "",
+   "first_capture": "",
+   "format": [
+    "social",
+    "video"
+   ],
+   "icon": "",
+   "judete": [],
+   "latest_post": "",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Judecata de Acum",
+   "og_image": "",
+   "rss_url": "",
+   "screenshot": false,
+   "slug": "judecata-de-acum",
+   "social": {},
+   "status": "colectare-interzisa",
+   "team_url": "",
+   "tip": [],
+   "url": "https://www.facebook.com/judecatadeacum",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 9700
+    },
+    "youtube": {
+     "data": "2025-10-31",
+     "valoare": 12300
+    }
+   },
+   "urmaritori_total": 22000
+  },
+  {
+   "about_url": "",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://liberinteleorman.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Libertate mai presus de toate",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2014-07-15",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/liber-in-teleorman.png",
+   "judete": [
+    "TR"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Liber în Teleorman",
+   "og_image": "img/og/liber-in-teleorman.webp",
+   "rss_url": "https://liberinteleorman.ro/feed/",
+   "screenshot": true,
+   "slug": "liber-in-teleorman",
+   "social": {
+    "facebook": "https://www.facebook.com/fresh1mai"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://liberinteleorman.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "fact-checking",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Ediție săptămânală despre dezinformare.",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2025-01-28",
+   "format": [
+    "newsletter"
+   ],
+   "icon": "img/icon/misreport.png",
+   "judete": [],
+   "latest_post": "2026-11-10",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Misreport",
+   "og_image": "img/og/misreport.webp",
+   "rss_url": "https://www.misreport.ro/feed",
+   "screenshot": true,
+   "slug": "misreport",
+   "social": {
+    "substack": "https://substack.com/tos"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [
+    "dezinformare"
+   ],
+   "url": "https://www.misreport.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 8400
+    },
+    "instagram": {
+     "data": "2025-10-31",
+     "valoare": 700
+    }
+   },
+   "urmaritori_total": 9100
+  },
+  {
+   "about_url": "https://newscenter.ro/despre-newscenter-ro/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2022-07-06",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/newscenter.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "NewsCenter",
+   "og_image": "img/og/newscenter.webp",
+   "rss_url": "https://newscenter.ro/feed/",
+   "screenshot": false,
+   "slug": "newscenter",
+   "social": {
+    "facebook": "https://www.facebook.com/newscenter.ro/",
+    "instagram": "https://www.instagram.com/newscenter.ro/"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://newscenter.ro",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.presshub.ro/echipa/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.presshub.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "https://www.presshub.ro/doneaza/",
+   "editor": "",
+   "first_capture": "2019-04-14",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/presshub.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon",
+    "paypal",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "PressHUB",
+   "og_image": "img/og/presshub.webp",
+   "rss_url": "https://www.presshub.ro/feed/",
+   "screenshot": false,
+   "slug": "presshub",
+   "social": {
+    "facebook": "https://www.facebook.com/PressHubRomania",
+    "instagram": "https://www.instagram.com/presshubro",
+    "telegram": "https://t.me/presshub_ro",
+    "x": "https://twitter.com/PressHubRo",
+    "youtube": "https://www.youtube.com/channel/UCgUd0UhioQWQBZ0DQOjxxPg"
+   },
+   "status": "online",
+   "team_url": "https://www.presshub.ro/echipa/",
+   "tip": [],
+   "url": "https://www.presshub.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://pressone.ro/despre-noi",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://pressone.ro/contact",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "https://pressone.ro/sustine",
+   "editor": "",
+   "first_capture": "2015-07-19",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/pressone.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "paypal",
+    "presspay"
+   ],
+   "newsletter_url": "https://pressone.ro/newslettere",
+   "nota": "",
+   "nume": "PressOne",
+   "og_image": "img/og/pressone.webp",
+   "rss_url": "https://pressone.ro/api/rss",
+   "screenshot": true,
+   "slug": "pressone",
+   "social": {
+    "facebook": "https://www.facebook.com/pressoneromania",
+    "instagram": "https://www.instagram.com/pressoneromania/",
+    "tiktok": "https://www.tiktok.com/@pressoneromania"
+   },
+   "status": "online",
+   "team_url": "https://pressone.ro/autor/redactia",
+   "tip": [],
+   "url": "https://pressone.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 96000
+    },
+    "instagram": {
+     "data": "2025-10-31",
+     "valoare": 24400
+    },
+    "x": {
+     "data": "2025-10-31",
+     "valoare": 12600
+    },
+    "youtube": {
+     "data": "2025-10-31",
+     "valoare": 6400
+    }
+   },
+   "urmaritori_total": 139400
+  },
+  {
+   "about_url": "https://publicrecord.ro/cine-suntem/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://publicrecord.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Redacție independentă dedicată jurnalismului de interes public.",
+   "donate_url": "https://publicrecord.ro/doneaza/",
+   "editor": "",
+   "first_capture": "2024-04-10",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/public-record.png",
+   "judete": [],
+   "latest_post": "2026-11-13",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Public Record",
+   "og_image": "img/og/public-record.webp",
+   "rss_url": "https://publicrecord.ro/feed/",
+   "screenshot": false,
+   "slug": "public-record",
+   "social": {
+    "facebook": "https://www.facebook.com/publicrecord.ro",
+    "instagram": "https://www.instagram.com/publicrecord.ro",
+    "linkedin": "https://www.linkedin.com/company/public-record-ro/"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://publicrecord.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://recorder.ro/cine-suntem/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://recorder.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Jurnalism onest, făcut cu pasiune și pus în serviciul public.",
+   "donate_url": "https://recorder.ro/sustine/",
+   "editor": "",
+   "first_capture": "2017-05-19",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/recorder.png",
+   "judete": [],
+   "latest_post": "2026-11-12",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "braintree",
+    "patreon",
+    "bancar",
+    "sms"
+   ],
+   "newsletter_url": "https://recorder.ro/newsletter",
+   "nota": "",
+   "nume": "Recorder",
+   "og_image": "img/og/recorder.webp",
+   "rss_url": "https://recorder.ro/feed/",
+   "screenshot": true,
+   "slug": "recorder",
+   "social": {
+    "facebook": "https://www.facebook.com/myrecorder",
+    "instagram": "https://www.instagram.com/recorder.ro/",
+    "linkedin": "https://www.linkedin.com/company/79011747/admin/feed/posts/",
+    "youtube": "https://www.youtube.com/channel/UChDQ6nYN6XyRU-8IEgbym1g"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [
+    "investigatie",
+    "video"
+   ],
+   "url": "https://recorder.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 612000
+    },
+    "instagram": {
+     "data": "2025-10-31",
+     "valoare": 228000
+    },
+    "x": {
+     "data": "2025-10-31",
+     "valoare": 2000
+    },
+    "youtube": {
+     "data": "2025-10-31",
+     "valoare": 760000
+    }
+   },
+   "urmaritori_total": 1602000
+  },
+  {
+   "about_url": "https://republica.ro/despre-cookies",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "opinie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2015-11-14",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/republica.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Republica",
+   "og_image": "img/og/republica.webp",
+   "rss_url": "https://republica.ro/rss",
+   "screenshot": false,
+   "slug": "republica",
+   "social": {
+    "instagram": "https://www.instagram.com/republica_ro/",
+    "x": "https://x.com/Republica_ro"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://republica.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.riseproject.ro/about-us/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Investighează grupările de crimă organizată și corupția de regiune. Membru OCCRP",
+   "donate_url": "https://www.riseproject.ro/donatii/",
+   "editor": "",
+   "first_capture": "2012-01-31",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/rise-project.png",
+   "judete": [],
+   "latest_post": "2026-11-13",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon",
+    "paypal",
+    "bancar",
+    "presspay"
+   ],
+   "newsletter_url": "https://www.riseproject.ro/abonare-newsletter/",
+   "nota": "",
+   "nume": "Rise Project",
+   "og_image": "img/og/rise-project.webp",
+   "rss_url": "https://www.riseproject.ro/feed/",
+   "screenshot": false,
+   "slug": "rise-project",
+   "social": {
+    "facebook": "https://www.facebook.com/riseproject.ro/",
+    "instagram": "https://www.instagram.com/riseproject.ro/",
+    "patreon": "https://www.patreon.com/user",
+    "x": "https://twitter.com/riseprojectro/",
+    "youtube": "https://www.youtube.com/@riseromania"
+   },
+   "status": "online",
+   "team_url": "https://www.riseproject.ro/team/",
+   "tip": [],
+   "url": "https://www.riseproject.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 215000
+    },
+    "instagram": {
+     "data": "2025-10-31",
+     "valoare": 15000
+    },
+    "x": {
+     "data": "2025-10-31",
+     "valoare": 3500
+    },
+    "youtube": {
+     "data": "2025-10-31",
+     "valoare": 44000
+    }
+   },
+   "urmaritori_total": 277500
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "tematic",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Investigații și reportaje despre cultele din România",
+   "donate_url": "https://safielumina.ro/cum-functioneaza/",
+   "editor": "",
+   "first_capture": "2017-06-03",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/safielumina.png",
+   "judete": [],
+   "latest_post": "2026-04-21",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "paypal",
+    "bancar"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Să Fie Lumină",
+   "og_image": "img/og/safielumina.webp",
+   "rss_url": "https://safielumina.ro/feed/",
+   "screenshot": true,
+   "slug": "safielumina",
+   "social": {
+    "facebook": "https://www.facebook.com/safielumina.ro/",
+    "x": "https://twitter.com/Sa_fie_lumina",
+    "youtube": "https://www.youtube.com/channel/UCRwUrd93W7aW1kEC0hjDKjw"
+   },
+   "status": "online",
+   "team_url": "https://safielumina.ro/echipa/",
+   "tip": [
+    "culte"
+   ],
+   "url": "https://safielumina.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://snoop.ro/cine-suntem/",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://snoop.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Jurnalism independent de investigații și reportaje în profunzime",
+   "donate_url": "https://snoop.ro/sustine/",
+   "editor": "",
+   "first_capture": "2013-04-13",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/snoop.png",
+   "judete": [],
+   "latest_post": "2026-11-12",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular",
+    "bancar",
+    "presspay"
+   ],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Snoop",
+   "og_image": "img/og/snoop.webp",
+   "rss_url": "https://snoop.ro/feed/",
+   "screenshot": false,
+   "slug": "snoop",
+   "social": {
+    "facebook": "https://www.facebook.com/redactia.snoop",
+    "instagram": "https://instagram.com/snoop.ro",
+    "youtube": "https://www.youtube.com/@redactiasnoop"
+   },
+   "status": "online",
+   "team_url": "https://snoop.ro/author/redactia/",
+   "tip": [],
+   "url": "https://snoop.ro/",
+   "urmaritori": {
+    "facebook": {
+     "data": "2025-10-31",
+     "valoare": 12000
+    },
+    "instagram": {
+     "data": "2025-10-31",
+     "valoare": 18000
+    }
+   },
+   "urmaritori_total": 30000
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Știri, analize, anchete, dezvăluiri, informații utile și soluții la probleme.",
+   "donate_url": "https://spotmedia.ro/sustine-arca-jurnalistilor",
+   "editor": "",
+   "first_capture": "2006-07-05",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/spotmedia.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular",
+    "bancar"
+   ],
+   "newsletter_url": "https://spotmedia.ro/newsletter-aboneaza-te",
+   "nota": "",
+   "nume": "Spotmedia",
+   "og_image": "img/og/spotmedia.webp",
+   "rss_url": "https://spotmedia.ro/feed",
+   "screenshot": false,
+   "slug": "spotmedia",
+   "social": {
+    "facebook": "https://www.facebook.com/spotmedia.ro/",
+    "instagram": "https://www.instagram.com/spotmedia.ro",
+    "x": "https://x.com/spotmedia_ro",
+    "youtube": "https://www.youtube.com/playlist?list=PLIsLKphPS_Ts"
+   },
+   "status": "online",
+   "team_url": "https://spotmedia.ro/stiri/autor/redactia-spotmediaro",
+   "tip": [],
+   "url": "https://spotmedia.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "generalist",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://stareanatiei.ro/contact-us/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Dragoș Pătraru. Vasile Nicolae (Starea impostorilor)",
+   "donate_url": "https://stareanatiei.ro/sustine/",
+   "editor": "",
+   "first_capture": "2013-09-26",
+   "format": [
+    "site",
+    "video"
+   ],
+   "icon": "img/icon/starea-natiei.png",
+   "judete": [],
+   "latest_post": "2026-11-12",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "patreon"
+   ],
+   "newsletter_url": "https://stareanatiei.ro/newsletter/",
+   "nota": "",
+   "nume": "Starea Nației",
+   "og_image": "img/og/starea-natiei.webp",
+   "rss_url": "https://stareanatiei.ro/feed/",
+   "screenshot": false,
+   "slug": "starea-natiei",
+   "social": {
+    "instagram": "https://www.instagram.com/stareanatiei",
+    "x": "https://x.com/StareaNatiei",
+    "youtube": "https://www.youtube.com/@StareaNatiei"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [
+    "video"
+   ],
+   "url": "https://stareanatiei.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://stiricraiova.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Craiova",
+   "donate_url": "",
+   "editor": "",
+   "first_capture": "2022-07-04",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/stiri-craiova.png",
+   "judete": [
+    "DJ"
+   ],
+   "latest_post": "2026-11-12",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Știri Craiova",
+   "og_image": "img/og/stiri-craiova.webp",
+   "rss_url": "https://stiricraiova.ro/feed/",
+   "screenshot": true,
+   "slug": "stiri-craiova",
+   "social": {
+    "facebook": "https://www.facebook.com/stiricraiova.ro",
+    "instagram": "https://www.instagram.com/stiricraiova",
+    "x": "https://x.com/StiriCraiova",
+    "youtube": "https://www.youtube.com/@stiricraiovadolj"
+   },
+   "status": "online",
+   "team_url": "https://stiricraiova.ro/contact/",
+   "tip": [],
+   "url": "https://stiricraiova.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "",
+   "acoperire": "local",
+   "an_infiintare": "",
+   "categorie": "local",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.turnulsfatului.ro/contact/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "Știri din Sibiu",
+   "donate_url": "https://www.turnulsfatului.ro/doneaza/",
+   "editor": "",
+   "first_capture": "2009-08-26",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/turnul-sfatului.png",
+   "judete": [
+    "SB"
+   ],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "",
+   "nota": "",
+   "nume": "Turnul Sfatului",
+   "og_image": "img/og/turnul-sfatului.webp",
+   "rss_url": "https://www.turnulsfatului.ro/feed/",
+   "screenshot": false,
+   "slug": "turnul-sfatului",
+   "social": {
+    "facebook": "https://www.facebook.com/TurnulSfatului/",
+    "instagram": "https://www.instagram.com/turnulsfatului/",
+    "youtube": "https://www.youtube.com/channel/UC7Qs6mrT_XW-iIJuecb6VfQ"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [],
+   "url": "https://www.turnulsfatului.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
+   "about_url": "https://www.veridica.ro/p/despre-noi",
+   "acoperire": "national",
+   "an_infiintare": "",
+   "categorie": "fact-checking",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://www.veridica.ro/p/contact",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "",
+   "descriere_scurta": "monitorizarea, analiza și demontarea campaniilor de fake news, dezinformare și manipulare",
+   "donate_url": "https://www.veridica.ro/p/donatii",
+   "editor": "",
+   "first_capture": "2021-01-03",
+   "format": [
+    "site"
+   ],
+   "icon": "img/icon/veridica.png",
+   "judete": [],
+   "latest_post": "2026-11-16",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [
+    "formular",
+    "bancar",
+    "presspay"
+   ],
+   "newsletter_url": "https://www.veridica.ro/newsletter/subscribe",
+   "nota": "",
+   "nume": "Veridica",
+   "og_image": "img/og/veridica.webp",
+   "rss_url": "https://www.veridica.ro/feeds",
+   "screenshot": true,
+   "slug": "veridica",
+   "social": {
+    "facebook": "https://www.facebook.com/Veridica.ro",
+    "instagram": "https://www.instagram.com/veridica.ro/",
+    "linkedin": "https://www.linkedin.com/company/veridica1/",
+    "telegram": "https://t.me/veridica",
+    "tiktok": "https://www.tiktok.com/@veridica.ro",
+    "x": "https://twitter.com/Veridica1",
+    "youtube": "https://www.youtube.com/playlist?list=PLqAMEN4ruAGDPeX2QS0_qqUIdW4bQsjf1"
+   },
+   "status": "online",
+   "team_url": "",
+   "tip": [
+    "dezinformare"
+   ],
+   "url": "https://www.veridica.ro/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  }
+ ],
+ "order": {
+  "acoperire": [
+   "national",
+   "regional",
+   "local"
+  ],
+  "categorie": [
+   "investigatie",
+   "local",
+   "tematic",
+   "generalist",
+   "opinie",
+   "fact-checking",
+   "cultural"
+  ],
+  "clasificare_stare": [
+   "propus",
+   "acceptat"
+  ],
+  "format": [
+   "site",
+   "newsletter",
+   "podcast",
+   "video",
+   "social"
+  ],
+  "judet": [
+   "AB",
+   "AR",
+   "AG",
+   "BC",
+   "BH",
+   "BN",
+   "BT",
+   "BR",
+   "BV",
+   "B",
+   "BZ",
+   "CL",
+   "CS",
+   "CJ",
+   "CT",
+   "CV",
+   "DB",
+   "DJ",
+   "GL",
+   "GR",
+   "GJ",
+   "HR",
+   "HD",
+   "IL",
+   "IS",
+   "IF",
+   "MM",
+   "MH",
+   "MS",
+   "NT",
+   "OT",
+   "PH",
+   "SJ",
+   "SM",
+   "SB",
+   "SV",
+   "TR",
+   "TM",
+   "TL",
+   "VL",
+   "VS",
+   "VN"
+  ],
+  "limba": [
+   "ro",
+   "hu",
+   "en"
+  ],
+  "metoda_donatie": [
+   "paypal",
+   "patreon",
+   "presspay",
+   "stripe",
+   "braintree",
+   "revolut",
+   "euplatesc",
+   "bancar",
+   "sms",
+   "formular",
+   "buymeacoffee",
+   "substack",
+   "3-5-procente"
+  ],
+  "retea": [
+   "facebook",
+   "instagram",
+   "youtube",
+   "x",
+   "tiktok",
+   "linkedin",
+   "bluesky",
+   "threads",
+   "mastodon",
+   "telegram",
+   "substack",
+   "patreon",
+   "newsletter"
+  ],
+  "stare": [
+   "arhivat",
+   "offline",
+   "ascuns"
+  ],
+  "tip": [
+   "investigatie",
+   "reportaj",
+   "video",
+   "podcast",
+   "dezinformare",
+   "politic",
+   "justitie",
+   "crima-organizata",
+   "culte",
+   "mediu",
+   "economie",
+   "administratie-locala",
+   "explicativ",
+   "satira"
+  ]
+ },
+ "vocab": {
+  "acoperire": {
+   "local": "Local",
+   "national": "Național",
+   "regional": "Regional"
+  },
+  "categorie": {
+   "cultural": "Cultural",
+   "fact-checking": "Verificare și dezinformare",
+   "generalist": "Generalist",
+   "investigatie": "Investigație",
+   "local": "Local",
+   "opinie": "Opinie și analiză",
+   "tematic": "Tematic"
+  },
+  "clasificare_stare": {
+   "acceptat": "Acceptat",
+   "propus": "Propus"
+  },
+  "format": {
+   "newsletter": "Newsletter",
+   "podcast": "Podcast",
+   "site": "Site",
+   "social": "Rețele sociale",
+   "video": "Video"
+  },
+  "judet": {
+   "AB": "Alba",
+   "AG": "Argeș",
+   "AR": "Arad",
+   "B": "București",
+   "BC": "Bacău",
+   "BH": "Bihor",
+   "BN": "Bistrița-Năsăud",
+   "BR": "Brăila",
+   "BT": "Botoșani",
+   "BV": "Brașov",
+   "BZ": "Buzău",
+   "CJ": "Cluj",
+   "CL": "Călărași",
+   "CS": "Caraș-Severin",
+   "CT": "Constanța",
+   "CV": "Covasna",
+   "DB": "Dâmbovița",
+   "DJ": "Dolj",
+   "GJ": "Gorj",
+   "GL": "Galați",
+   "GR": "Giurgiu",
+   "HD": "Hunedoara",
+   "HR": "Harghita",
+   "IF": "Ilfov",
+   "IL": "Ialomița",
+   "IS": "Iași",
+   "MH": "Mehedinți",
+   "MM": "Maramureș",
+   "MS": "Mureș",
+   "NT": "Neamț",
+   "OT": "Olt",
+   "PH": "Prahova",
+   "SB": "Sibiu",
+   "SJ": "Sălaj",
+   "SM": "Satu Mare",
+   "SV": "Suceava",
+   "TL": "Tulcea",
+   "TM": "Timiș",
+   "TR": "Teleorman",
+   "VL": "Vâlcea",
+   "VN": "Vrancea",
+   "VS": "Vaslui"
+  },
+  "limba": {
+   "en": "Engleză",
+   "hu": "Maghiară",
+   "ro": "Română"
+  },
+  "metoda_donatie": {
+   "3-5-procente": "3,5% din impozit",
+   "bancar": "Transfer bancar",
+   "braintree": "Braintree / card",
+   "buymeacoffee": "Buy Me a Coffee",
+   "euplatesc": "euplatesc.ro",
+   "formular": "Formular pe site",
+   "patreon": "Patreon",
+   "paypal": "PayPal",
+   "presspay": "PressPay",
+   "revolut": "Revolut",
+   "sms": "SMS",
+   "stripe": "Stripe / card",
+   "substack": "Abonament Substack"
+  },
+  "retea": {
+   "bluesky": "Bluesky",
+   "facebook": "Facebook",
+   "instagram": "Instagram",
+   "linkedin": "LinkedIn",
+   "mastodon": "Mastodon",
+   "newsletter": "Newsletter",
+   "patreon": "Patreon",
+   "substack": "Substack",
+   "telegram": "Telegram",
+   "threads": "Threads",
+   "tiktok": "TikTok",
+   "x": "X",
+   "youtube": "YouTube"
+  },
+  "stare": {
+   "arhivat": "Arhivat",
+   "ascuns": "Ascuns",
+   "offline": "Offline"
+  },
+  "tip": {
+   "administratie-locala": "Administrație locală",
+   "crima-organizata": "Crimă organizată",
+   "culte": "Culte",
+   "dezinformare": "Dezinformare",
+   "economie": "Economie",
+   "explicativ": "Explicativ",
+   "investigatie": "Investigație",
+   "justitie": "Justiție",
+   "mediu": "Mediu",
+   "podcast": "Podcast",
+   "politic": "Politică",
+   "reportaj": "Reportaj",
+   "satira": "Satiră",
+   "video": "Video"
+  }
+ }
+}
