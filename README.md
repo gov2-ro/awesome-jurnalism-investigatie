@@ -82,7 +82,6 @@ Detalii pentru agenți și editori: [`CLAUDE.md`](CLAUDE.md).
 ## Istoric
 
 - Versiunea alfa: [gov2-ro.github.io/repository/jurnalism-independent](https://gov2-ro.github.io/repository/jurnalism-independent/).
-- Foaia de calcul inițială (învechită) este în `docs/tmp/`.
 
 ## Licență
 
