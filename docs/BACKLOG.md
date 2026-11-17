@@ -37,6 +37,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 - [ ] Owner: review the 5 long alpha texts moved to `descriere` (captura, drepturisistrambe, explicativ, factual, investigatiimedia). Write a short text of 90 characters or less for each.
 - [ ] Owner: decide the donation page of Snoop. `data/publicatii.csv` has `/sustine/`; the alpha page has `/cum-ne-finantam/`.
 - [ ] Owner: review `stiri-craiova` ("Craiova") and `starea-natiei` ("Dragoș Pătraru. Vasile Nicolae ..."). The alpha text is a weak description.
+- [ ] Deploy: `site/img/` holds images of hidden and `propus` rows; the deploy copies them. Copy only the images of published rows, or accept it.
 - [ ] Profiler: `dw-romania` screenshot shows a consent dialog; `liber-in-teleorman` shows an advert; `republica` image is blank grey; `iscoada` image is a broken render.
 - [ ] Site: a keyboard user opens the panel with Enter on a focused row. Check this with a screen reader.
 - [x] Profiler: `de-braila` timed out in the browser pass; fixed in v0.2 (wait for `domcontentloaded`).

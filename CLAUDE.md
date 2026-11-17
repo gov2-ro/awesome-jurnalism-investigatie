@@ -61,8 +61,8 @@ scripts/build.py → site/data.json, site/llms.txt → site/app.js (vanilla JS)
 
 ## Deployment
 
-- `scripts/deploy.sh [--dry-run]` deploys by hand. It runs `validate.py --publication`, builds
-  into a temporary folder and copies it with rsync to the host in `.env`
+- `scripts/deploy.sh [--dry-run]` deploys by hand. It runs `validate.py`, builds into a
+  temporary folder (`acceptat` rows only) and copies it with rsync to the host in `.env`
   (`DEPLOY_HOST`, `DEPLOY_PATH`; see `.env.example`). Git ignores `.env`.
 - The script refuses to run when `data/`, `scripts/` or `site/` has uncommitted changes.
 - gov2.ro has no deployment procedure of its own. The owner copies its index by hand.

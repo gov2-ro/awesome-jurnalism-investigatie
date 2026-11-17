@@ -13,7 +13,7 @@
 #
 # The script reads the env file as plain KEY=VALUE lines. It does not run the file as shell code.
 #
-# Steps: validate.py --publication, build.py into a temporary folder, rsync to the target.
+# Steps: validate.py, build.py into a temporary folder (acceptat rows only), rsync to the target.
 # The script refuses to run when data/, scripts/ or site/ has uncommitted changes,
 # so that the target always matches a commit. DEPLOY_ALLOW_DIRTY=1 skips that check.
 set -euo pipefail
@@ -72,7 +72,7 @@ if [ "${DEPLOY_ALLOW_DIRTY:-0}" != "1" ] && [ -n "$(git status --porcelain -- "$
   exit 1
 fi
 
-python3 scripts/validate.py --publication
+python3 scripts/validate.py
 
 BUILD="$(mktemp -d)"
 trap 'rm -rf "$BUILD"' EXIT

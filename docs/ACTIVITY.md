@@ -3,14 +3,18 @@
 ## 2026-11-17 — Deploy by rsync instead of a workflow (Opus)
 
 **Done**
-- `scripts/deploy.sh` and `.env.example`, after `ro-alert/tools/deploy.sh`. Steps: clean-tree check, `validate.py --publication`, `build.py --site-dir <temp>`, rsync to `DEPLOY_HOST:DEPLOY_PATH`.
+- `scripts/deploy.sh` and `.env.example`, after `ro-alert/tools/deploy.sh`. Steps: clean-tree check, `validate.py`, `build.py --site-dir <temp>`, rsync to `DEPLOY_HOST:DEPLOY_PATH`.
 - Removed `.github/workflows/deploy.yml`. Updated `CLAUDE.md` (Deployment) and the backlog.
-- Measured: a run to a local folder copied the complete site (index, app.js, style.css, data.json, llms.txt, img/, vendor/). With the current data, the `--publication` check stops the run on the 3 `propus` rows, as intended.
+- Measured: a run to a local folder copied the complete site (index, app.js, style.css, data.json, llms.txt, img/, vendor/). A dry run to the host over SSH listed 82 files.
 
 **Decided**
 - Deploy by hand with rsync over SSH. Rationale: gov2.ro (`gov2-ro/gov2-alpha-sunrise`) has no deployment procedure; the owner copies its index by hand. The workflow would push to a repo that publishes nothing. Cost: no deploy on push; the owner runs the script.
 - The build goes to a temporary folder, not to `site/`. The tracked `site/data.json` stays untouched, and the target matches the commit.
+- The deploy runs `validate.py`, not `validate.py --publication`. Rationale: the owner keeps the 3 `propus` rows unpublished for now, and `build.py` already leaves them out. Cost: the deploy no longer forces a decision on pending rows.
 - `DEPLOY_DELETE` defaults to 0, so a wrong `DEPLOY_PATH` cannot remove files of gov2.ro.
+
+**Hard**
+- The deploy also copies the images of rows that the site does not show (daredeseama, politicalaminut, romania-te-iubesc), because the build copies all of `site/img/`. No page links them.
 
 **Assumed**
 - `liste/jurnalism/` under the gov2.ro document root serves at `https://gov2.ro/liste/jurnalism/`. Not checked on the host.
