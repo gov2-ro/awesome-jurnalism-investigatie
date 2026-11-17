@@ -21,6 +21,7 @@ uv run scripts/profile.py                   # profile rows missing from profil.c
 uv run scripts/profile.py --only slug,slug  # profile some rows (--force: all rows, --no-shots: no screenshots)
 python3 -m unittest discover -s scripts -p "test_*.py" -v   # all tests (CI runs this)
 uv run scripts/share_image.py               # render site/img/share.png (og image) from site/data.json; run after a large list change
+scripts/deploy.sh --dry-run                 # show what a deploy copies to the host in .env; drop --dry-run to deploy
 ```
 
 `validate.py` and `build.py` are stdlib-only (CI uses Python 3.12). `profile.py` declares its
@@ -60,12 +61,14 @@ scripts/build.py → site/data.json, site/llms.txt → site/app.js (vanilla JS)
 
 ## Deployment
 
+- `scripts/deploy.sh [--dry-run]` deploys by hand. It runs `validate.py --publication`, builds
+  into a temporary folder and copies it with rsync to the host in `.env`
+  (`DEPLOY_HOST`, `DEPLOY_PATH`; see `.env.example`). Git ignores `.env`.
+- The script refuses to run when `data/`, `scripts/` or `site/` has uncommitted changes.
+- gov2.ro has no deployment procedure of its own. The owner copies its index by hand.
+  `liste/jurnalism/` on the host holds this list only.
 - `.github/workflows/validate.yml` runs `validate.py`, `build.py` and the tests on PRs and
-  pushes.
-- `.github/workflows/deploy.yml` runs on a push to `main`: `validate.py --publication`,
-  `build.py`, then it copies `site/` into `gov2-ro/gov2-alpha-sunrise` under
-  `liste/jurnalism/` and pushes. It uses the secret `GOV2RO_DEPLOY_KEY`. It touches no other
-  path in that repo.
+  pushes. No workflow deploys.
 - The links to this list from gov2.ro (`index.html`, `llms.txt`) and the redirect from the
   old page (`gov2-ro.github.io/repository/jurnalism-independent/`) belong to other projects.
   Report a change there to the owner; do not edit those repos.

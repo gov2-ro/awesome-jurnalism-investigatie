@@ -10,6 +10,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 - [x] `profile.py` and a first run over all rows (§5).
 - [x] Site with the gov2ro design system v0.9.1 (§7).
 - [x] Workflows `validate.yml` and `deploy.yml` (§8).
+- [x] `scripts/deploy.sh` replaces `deploy.yml`: rsync over SSH to the host in `.env` (2026-11-17).
 
 - [x] Review of v0.1 by Opus (`docs/ACTIVITY.md`, 2026-11-16 build entry).
 
@@ -21,7 +22,8 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 - [ ] Choose social icons: the site draws six simple glyphs, the rest show a letter.
 
 - [ ] Create the GitHub repo (`gov2-ro/...`) and push.
-- [ ] Create a deploy key with write access on `gov2-ro/gov2-alpha-sunrise`; store the private key as the secret `GOV2RO_DEPLOY_KEY` in this repo.
+- [-] Create a deploy key on `gov2-ro/gov2-alpha-sunrise`. Dropped: that repo is a hand-copied index with no deployment; `scripts/deploy.sh` replaces the workflow.
+- [ ] Write `.env` (`DEPLOY_HOST`, `DEPLOY_PATH`), then run `scripts/deploy.sh --dry-run` and `scripts/deploy.sh`.
 - [ ] Confirm the licence (data CC BY 4.0, code MIT?).
 - [ ] Decide the counties of Átlátszó Erdély (`acoperire=regional`).
 - [ ] Review the `propus` rows (genstiri, politicalaminut, daredeseama).

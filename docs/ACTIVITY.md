@@ -1,5 +1,20 @@
 # Activity
 
+## 2026-11-17 — Deploy by rsync instead of a workflow (Opus)
+
+**Done**
+- `scripts/deploy.sh` and `.env.example`, after `ro-alert/tools/deploy.sh`. Steps: clean-tree check, `validate.py --publication`, `build.py --site-dir <temp>`, rsync to `DEPLOY_HOST:DEPLOY_PATH`.
+- Removed `.github/workflows/deploy.yml`. Updated `CLAUDE.md` (Deployment) and the backlog.
+- Measured: a run to a local folder copied the complete site (index, app.js, style.css, data.json, llms.txt, img/, vendor/). With the current data, the `--publication` check stops the run on the 3 `propus` rows, as intended.
+
+**Decided**
+- Deploy by hand with rsync over SSH. Rationale: gov2.ro (`gov2-ro/gov2-alpha-sunrise`) has no deployment procedure; the owner copies its index by hand. The workflow would push to a repo that publishes nothing. Cost: no deploy on push; the owner runs the script.
+- The build goes to a temporary folder, not to `site/`. The tracked `site/data.json` stays untouched, and the target matches the commit.
+- `DEPLOY_DELETE` defaults to 0, so a wrong `DEPLOY_PATH` cannot remove files of gov2.ro.
+
+**Assumed**
+- `liste/jurnalism/` under the gov2.ro document root serves at `https://gov2.ro/liste/jurnalism/`. Not checked on the host.
+
 ## 2026-11-17 — Spacing tweaks (Opus)
 
 **Done**
