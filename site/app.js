@@ -50,13 +50,15 @@
   const sidebar = () => state.filtre === "lateral" && !narrow.matches;
 
   // ---- State in the URL ----
+  // Old slug -> current slug, so that old ?p= links keep working after a rename.
+  const SLUG_ALIASES = { drepturisistrambe: "ctrlf" };
   function readUrl() {
     const sp = new URLSearchParams(location.search);
     state.q = sp.get("q") || "";
     state.sort = SORTS.includes(sp.get("sort")) ? sp.get("sort") : "nume";
     state.view = VIEWS.includes(sp.get("view")) ? sp.get("view") : "compact";
     state.filtre = sp.get("filtre") === "lateral" ? "lateral" : "rand";
-    state.p = sp.get("p") || "";
+    state.p = SLUG_ALIASES[sp.get("p")] || sp.get("p") || "";
     for (const [k] of FIELDS) state.f[k] = (sp.get(k) || "").split(",").filter(Boolean);
   }
   function queryString(withPanel) {

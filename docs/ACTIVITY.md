@@ -1,5 +1,19 @@
 # Activity
 
+## 2026-12-05 — Rename drepturisistrambe to ctrlf (Sonnet)
+
+**Done**
+- The row `drepturisistrambe` (Substack newsletter) is now `ctrlf` (`https://ctrlf.media/`, a live site). Filled about and team pages, founding year, social links, and the old Substack in `linkuri`.
+- Renamed the images by re-running `profile.py --only ctrlf`; removed the old `profil.csv` row and the old images. `urmaritori.csv` had no rows for the old slug.
+- Added `SLUG_ALIASES` in `site/app.js`: an old `?p=drepturisistrambe` link opens the `ctrlf` panel.
+
+**Hard**
+- `/sustine-ne/` and `/support-us/` return 404 on the site, so `pagina_donatii` and `metode_donatii` stay empty.
+
+**Decided**
+- Redirect in the client, as a constant in `app.js`. Rationale: the site is static and a panel link is only `?p=<slug>`. Cost of a data column: a schema change in four files for one alias.
+- `an_infiintare` = 2024: the about page dates the first newsletter to December 2024; the site launched in 2026.
+
 ## 2026-11-17 — Deploy by rsync instead of a workflow (Opus)
 
 **Done**

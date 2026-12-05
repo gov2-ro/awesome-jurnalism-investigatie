@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16",
+ "generated": "2026-12-05",
  "items": [
   {
    "about_url": "https://atlatszo.ro/ro/despre-noi/",
@@ -278,6 +278,53 @@
    "urmaritori_total": 0
   },
   {
+   "about_url": "https://ctrlf.media/despre-noi/",
+   "acoperire": "national",
+   "an_infiintare": "2024",
+   "categorie": "investigatie",
+   "clasificare_stare": "acceptat",
+   "contact_url": "https://ctrlf.media/trimite-un-pont/",
+   "data_adaugarii": "2026-11-16",
+   "descriere": "Publicație independentă cu investigații, analize și vizualizări de date, materiale explicative și opinii despre propagandă, dezinformare, Big Tech, drepturile omului și atacurile asupra democrației. A pornit din newsletterul Drepturi și strâmbe (decembrie 2024), al jurnaliștilor Luiza Vasiliu și Victor Ilie; echipa are 7 jurnaliști.",
+   "descriere_scurta": "Investigații despre dezinformare, propagandă, Big Tech și drepturile omului",
+   "donate_url": "https://ctrlf.media/sustine-ne/",
+   "editor": "Luiza Vasiliu, Victor Ilie (co-fondatori)",
+   "first_capture": "",
+   "format": [
+    "site",
+    "newsletter"
+   ],
+   "icon": "img/icon/ctrlf.png",
+   "judete": [],
+   "latest_post": "2026-12-02",
+   "limba": [
+    "ro"
+   ],
+   "metode_donatii": [],
+   "newsletter_url": "https://ctrlf.media/newsletter/",
+   "nota": "Fostul newsletter Drepturi și strâmbe (Substack), devenit site în 2026. Site-ul nu spune cine îl deține juridic și nici cum se finanțează; paginile „Susține-ne” dau 404 la verificare.",
+   "nume": "CtrlF",
+   "og_image": "img/og/ctrlf.webp",
+   "rss_url": "https://ctrlf.media/rss/",
+   "screenshot": false,
+   "slug": "ctrlf",
+   "social": {
+    "facebook": "https://www.facebook.com/profile.php",
+    "instagram": "https://www.instagram.com/ctrlf.media",
+    "substack": "https://substack.com/@drepturisistrambe",
+    "tiktok": "https://www.tiktok.com/@ctrlf.media"
+   },
+   "status": "online",
+   "team_url": "https://ctrlf.media/despre-noi/#echipa",
+   "tip": [
+    "investigatie",
+    "dezinformare"
+   ],
+   "url": "https://ctrlf.media/",
+   "urmaritori": {},
+   "urmaritori_total": 0
+  },
+  {
    "about_url": "https://debraila.ro/cockies/",
    "acoperire": "local",
    "an_infiintare": "",
@@ -361,44 +408,6 @@
    "team_url": "",
    "tip": [],
    "url": "https://dela0.ro/",
-   "urmaritori": {},
-   "urmaritori_total": 0
-  },
-  {
-   "about_url": "",
-   "acoperire": "national",
-   "an_infiintare": "",
-   "categorie": "investigatie",
-   "clasificare_stare": "acceptat",
-   "contact_url": "",
-   "data_adaugarii": "2026-11-16",
-   "descriere": "Despre drepturile noastre și strâmbele lor, facem fact-checking, documentăm ura (Luiza Vasiliu și Victor Ilie)",
-   "descriere_scurta": "",
-   "donate_url": "",
-   "editor": "",
-   "first_capture": "2025-01-14",
-   "format": [
-    "newsletter"
-   ],
-   "icon": "img/icon/drepturisistrambe.png",
-   "judete": [],
-   "latest_post": "",
-   "limba": [
-    "ro"
-   ],
-   "metode_donatii": [],
-   "newsletter_url": "",
-   "nota": "Va deveni CtrlF.media (după descrierea newsletterului).",
-   "nume": "Drepturi și strâmbe",
-   "og_image": "img/og/drepturisistrambe.webp",
-   "rss_url": "",
-   "screenshot": false,
-   "slug": "drepturisistrambe",
-   "social": {},
-   "status": "online",
-   "team_url": "",
-   "tip": [],
-   "url": "https://substack.com/@drepturisistrambe",
    "urmaritori": {},
    "urmaritori_total": 0
   },

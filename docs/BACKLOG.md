@@ -34,7 +34,7 @@ Statuses: `[ ]` open, `[~]` in progress, `[x]` done, `[-]` dropped.
 ## Later
 
 - [ ] Add `descriere_scurta` to the 16 accepted rows that lack it (validate warns). The alpha page gave 16 of 32.
-- [ ] Owner: review the 5 long alpha texts moved to `descriere` (captura, drepturisistrambe, explicativ, factual, investigatiimedia). Write a short text of 90 characters or less for each.
+- [ ] Owner: review the 5 long alpha texts moved to `descriere` (captura, ctrlf (was drepturisistrambe), explicativ, factual, investigatiimedia). Write a short text of 90 characters or less for each.
 - [ ] Owner: decide the donation page of Snoop. `data/publicatii.csv` has `/sustine/`; the alpha page has `/cum-ne-finantam/`.
 - [ ] Owner: review `stiri-craiova` ("Craiova") and `starea-natiei` ("Dragoș Pătraru. Vasile Nicolae ..."). The alpha text is a weak description.
 - [ ] Deploy: `site/img/` holds images of hidden and `propus` rows; the deploy copies them. Copy only the images of published rows, or accept it.
