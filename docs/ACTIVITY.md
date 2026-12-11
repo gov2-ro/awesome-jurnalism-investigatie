@@ -1,5 +1,16 @@
 # Activity
 
+## 2026-12-11 — Compact view rhythm (Sonnet)
+
+**Done**
+- `compact()` in `site/app.js` now has three lines: name, status, social icons and heart; description; tags. Cards have a minimum height of 76 px.
+- Checked in Chrome at 1300 px width, two columns.
+
+**Decided**
+- The compact card no longer shows the donation methods as text. Rationale: their length made the rows uneven. The heart tooltip, the list view and the panel still show them. Cost: the reader needs one hover or click for the methods.
+- Equal minimum height, not fixed lines. Fixed lines left large gaps. Cost: cards without a description have blank space below the title.
+- Not checked: the 3-column and the mobile layout.
+
 ## 2026-12-05 — Rename drepturisistrambe to ctrlf (Sonnet)
 
 **Done**

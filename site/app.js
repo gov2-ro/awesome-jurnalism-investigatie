@@ -199,12 +199,13 @@
 
   // Compact: the list row as a small card; 2 or 3 columns on wide screens.
   function compact(i) {
-    const don = donation(i);
+    const don = donation(i, false);
+    const tg = tags(i);
     return `<li class="jl-cc jl-row" data-slug="${esc(i.slug)}" tabindex="0">
-      <div class="jl-pub">${iconImg(i, 24)}<div class="jl-pub-t">
-        <div class="jl-line1"><a class="jl-name jl-above" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.nume)}</a>${statusTag(i)}<span class="jl-tags">${tags(i)}</span></div>
-        ${i.descriere_scurta ? `<div class="jl-desc" title="${esc(i.descriere_scurta)}">${esc(i.descriere_scurta)}</div>` : ""}
-        ${socialList(i) || don ? `<div class="jl-ccfoot">${socialList(i)}${don ? `<div class="jl-ccdon">${don}</div>` : ""}</div>` : ""}
+      <div class="jl-pub">${iconImg(i, 34)}<div class="jl-pub-t">
+        <div class="jl-line1"><a class="jl-name jl-above" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.nume)}</a>${statusTag(i)}${socialList(i)}${don ? `<span class="jl-ccdon">${don}</span>` : ""}</div>
+        <div class="jl-desc" title="${esc(i.descriere_scurta || "")}">${esc(i.descriere_scurta || "")}</div>
+        <div class="jl-tags jl-cctags">${tg}</div>
       </div></div></li>`;
   }
   function row(i) {

@@ -243,3 +243,16 @@
 .jl-gc-txt { justify-content: center; }
 .jl-gc-foot { margin-top: 2px; }
 .jl-sec + .jl-sec { margin-top: 2.5rem; }
+
+/* Compact rhythm: three fixed lines (name + icons + heart, description, tags), the same height for every card. */
+.jl-cc .jl-pub-t { gap: 2px; }
+.jl-cc .jl-pub { align-items: flex-start; }
+.jl-cc .jl-line1 { gap: 6px; min-height: 22px; }
+.jl-cc .jl-line1 .jl-social { flex: none; margin-left: 2px; }
+.jl-cc .jl-ccdon { margin-left: auto; flex: none; }
+.jl-cc .jl-desc { color: rgb(var(--g2-color-text)); }
+.jl-cc .jl-desc:empty, .jl-cc .jl-cctags:empty { display: none; }
+.jl-cc .jl-cctags { align-items: center; margin-top: 1px; }
+.jl-cc { padding: 9px 6px 8px; min-height: 76px; box-sizing: border-box; }
+.jl-cc .jl-social a { width: 22px; height: 22px; }
+.jl-cc .jl-social svg { width: 16px; height: 16px; }
